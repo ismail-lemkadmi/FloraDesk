@@ -1,0 +1,103 @@
+
+[
+  {
+    "id": "plant-001",
+    "nom": "Menthe verte",
+    "nomScientifique": "Mentha spicata",
+    "categorie": "Aromatique",
+    "exposition": "Soleil",
+    "quantite": 25,
+    "prixUnitaire": 15,
+    "image": ""
+  },
+  {
+    "id": "plant-002",
+    "nom": "Basilic",
+    "nomScientifique": "Ocimum basilicum",
+    "categorie": "Aromatique",
+    "exposition": "Soleil",
+    "quantite": 18,
+    "prixUnitaire": 20,
+    "image": ""
+  },
+  {
+    "id": "plant-003",
+    "nom": "Cactus",
+    "nomScientifique": "Cactaceae",
+    "categorie": "Succulente",
+    "exposition": "Soleil",
+    "quantite": 4,
+    "prixUnitaire": 35,
+    "image": ""
+  },
+  {
+    "id": "plant-004",
+    "nom": "Aloe Vera",
+    "nomScientifique": "Aloe barbadensis",
+    "categorie": "Succulente",
+    "exposition": "Mi-ombre",
+    "quantite": 12,
+    "prixUnitaire": 40,
+    "image": ""
+  },
+  {
+    "id": "plant-005",
+    "nom": "Rose rouge",
+    "nomScientifique": "Rosa",
+    "categorie": "Fleur",
+    "exposition": "Soleil",
+    "quantite": 30,
+    "prixUnitaire": 25,
+    "image": ""
+  },
+  {
+    "id": "plant-006",
+    "nom": "Monstera",
+    "nomScientifique": "Monstera deliciosa",
+    "categorie": "Intérieur",
+    "exposition": "Mi-ombre",
+    "quantite": 8,
+    "prixUnitaire": 120,
+    "image": ""
+  },
+  {
+    "id": "plant-007",
+    "nom": "Ficus",
+    "nomScientifique": "Ficus benjamina",
+    "categorie": "Intérieur",
+    "exposition": "Lumière indirecte",
+    "quantite": 15,
+    "prixUnitaire": 90,
+    "image": ""
+  },
+  {
+    "id": "plant-008",
+    "nom": "Citronnier",
+    "nomScientifique": "Citrus limon",
+    "categorie": "Arbre fruitier",
+    "exposition": "Soleil",
+    "quantite": 3,
+    "prixUnitaire": 150,
+    "image": ""
+  },
+  {
+    "id": "plant-009",
+    "nom": "Olivier",
+    "nomScientifique": "Olea europaea",
+    "categorie": "Arbre fruitier",
+    "exposition": "Soleil",
+    "quantite": 10,
+    "prixUnitaire": 200,
+    "image": ""
+  },
+  {
+    "id": "plant-010",
+    "nom": "Lavande",
+    "nomScientifique": "Lavandula",
+    "categorie": "Aromatique",
+    "exposition": "Soleil",
+    "quantite": 5,
+    "prixUnitaire": 30,
+    "image": ""
+  }
+]

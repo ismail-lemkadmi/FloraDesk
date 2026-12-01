@@ -1,0 +1,259 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FloraDesk - Gestion de pépinière</title>
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body>
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+        <h2>🌿 FloraDesk</h2>
+
+        <nav>
+            <a href="#dashboard">Accueil</a>
+            <a href="#inventory">Inventaire</a>
+            <a href="#weather">Météo</a>
+            <a href="#about">À propos</a>
+        </nav>
+    </aside>
+
+
+    <!-- Main Content -->
+    <main class="main-content">
+
+        <!-- Header -->
+        <header class="header">
+            <h1>Tableau de bord</h1>
+            <p>Gestion de votre pépinière</p>
+        </header>
+
+
+        <!-- Dashboard -->
+        <section id="dashboard">
+
+            <h2>Bonjour ! 👋</h2>
+            <p>Voici un aperçu de votre pépinière.</p>
+
+            <!-- Statistics -->
+            <div class="stats">
+
+                <article class="stat-card">
+                    <h3>Références</h3>
+                    <p id="total-plants">0</p>
+                </article>
+
+                <article class="stat-card">
+                    <h3>Quantité totale</h3>
+                    <p id="total-quantity">0</p>
+                </article>
+
+                <article class="stat-card">
+                    <h3>Valeur du stock</h3>
+                    <p id="total-value">0 DH</p>
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- Weather -->
+        <section id="weather">
+
+            <h2>Météo</h2>
+
+            <div class="weather-card">
+
+                <form id="weather-form">
+                    <label for="city">Choisir une ville</label>
+                    <input
+                        type="text"
+                        id="city"
+                        placeholder="Exemple : Nador"
+                    >
+
+                    <button type="submit">Rechercher</button>
+                </form>
+
+                <p id="weather-loading" hidden>Chargement...</p>
+                <p id="weather-error" role="alert" hidden></p>
+
+                <div id="weather-result" aria-live="polite">
+                    <p>Température : -- °C</p>
+                    <p>Vent : -- km/h</p>
+                    <p>Précipitations : -- mm</p>
+                    <p>Conseil : --</p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Inventory -->
+        <section id="inventory">
+
+            <div class="section-header">
+                <h2>Inventaire des plantes</h2>
+
+                <button id="add-plant-btn">
+                    + Ajouter une plante
+                </button>
+            </div>
+
+
+            <!-- Search and Filters -->
+            <div class="filters">
+
+                <input
+                    type="search"
+                    id="search"
+                    placeholder="Rechercher une plante..."
+                >
+
+                <select id="category-filter">
+                    <option value="">Toutes les catégories</option>
+                    <option value="Intérieur">Intérieur</option>
+                    <option value="Aromatique">Aromatique</option>
+                    <option value="Arbre fruitier">Arbre fruitier</option>
+                    <option value="Succulente">Succulente</option>
+                    <option value="Fleur">Fleur</option>
+                </select>
+
+                <select id="sort-plants">
+                    <option value="">Trier par</option>
+                    <option value="name-asc">Nom A - Z</option>
+                    <option value="name-desc">Nom Z - A</option>
+                    <option value="price-asc">Prix croissant</option>
+                    <option value="price-desc">Prix décroissant</option>
+                    <option value="quantity">Quantité</option>
+                </select>
+
+            </div>
+
+
+            <!-- Plants List -->
+            <div id="plants-list" class="plants-list" aria-live="polite">
+
+                <!-- Les cartes des plantes seront ajoutées avec JavaScript -->
+
+            </div>
+
+            <p id="empty-message" hidden>
+                Aucune plante trouvée.
+            </p>
+
+        </section>
+
+
+        <!-- Add / Edit Plant Form -->
+        <section id="plant-form-section" hidden>
+
+            <h2 id="form-title">Ajouter une plante</h2>
+
+            <form id="plant-form">
+
+                <div class="form-group">
+                    <label for="plant-name">Nom de la plante</label>
+                    <input
+                        type="text"
+                        id="plant-name"
+                        required
+                        aria-describedby="name-error"
+                    >
+                    <small id="name-error"></small>
+                </div>
+
+                <div class="form-group">
+                    <label for="scientific-name">Nom scientifique</label>
+                    <input type="text" id="scientific-name">
+                </div>
+
+                <div class="form-group">
+                    <label for="plant-category">Catégorie</label>
+                    <select id="plant-category" required>
+                        <option value="">Choisir une catégorie</option>
+                        <option value="Intérieur">Intérieur</option>
+                        <option value="Aromatique">Aromatique</option>
+                        <option value="Arbre fruitier">Arbre fruitier</option>
+                        <option value="Succulente">Succulente</option>
+                        <option value="Fleur">Fleur</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="plant-exposure">Exposition</label>
+                    <select id="plant-exposure" required>
+                        <option value="">Choisir l'exposition</option>
+                        <option value="Soleil">Soleil</option>
+                        <option value="Mi-ombre">Mi-ombre</option>
+                        <option value="Ombre">Ombre</option>
+                        <option value="Lumière indirecte">Lumière indirecte</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="plant-quantity">Quantité</label>
+                    <input
+                        type="number"
+                        id="plant-quantity"
+                        min="0"
+                        step="1"
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="plant-price">Prix unitaire (DH)</label>
+                    <input
+                        type="number"
+                        id="plant-price"
+                        min="0.01"
+                        step="0.01"
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="plant-image">URL de l'image (optionnel)</label>
+                    <input type="url" id="plant-image">
+                </div>
+
+                <button type="submit">Enregistrer</button>
+                <button type="button" id="cancel-form">Annuler</button>
+
+            </form>
+
+        </section>
+
+
+        <!-- About -->
+        <section id="about">
+
+            <h2>À propos de FloraDesk</h2>
+
+            <p>
+                FloraDesk est une application web qui facilite
+                la gestion du stock d'une pépinière et permet
+                de consulter les informations météorologiques.
+            </p>
+
+        </section>
+
+
+        <!-- Footer -->
+        <footer>
+            <p>© 2026 FloraDesk - Gestion de pépinière</p>
+        </footer>
+
+    </main>
+
+    <script type="module" src="./js/main.js"></script>
+
+</body>
+</html>
