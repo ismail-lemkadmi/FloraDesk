@@ -1,103 +1,103 @@
 
 [
   {
-    "id": "plant-001",
+    "id": 1,
     "nom": "Menthe verte",
     "nomScientifique": "Mentha spicata",
     "categorie": "Aromatique",
     "exposition": "Soleil",
     "quantite": 25,
     "prixUnitaire": 15,
-    "image": ""
+    "image": "https://images.unsplash.com/photo-1628556270448-4d4e4148e1b1?w=600"
   },
   {
-    "id": "plant-002",
+    "id": 2,
     "nom": "Basilic",
     "nomScientifique": "Ocimum basilicum",
     "categorie": "Aromatique",
     "exposition": "Soleil",
     "quantite": 18,
     "prixUnitaire": 20,
-    "image": ""
+    "image": "https://images.unsplash.com/photo-1618375569909-3c8616cf7733?w=600"
   },
   {
-    "id": "plant-003",
+    "id": 3,
     "nom": "Cactus",
     "nomScientifique": "Cactaceae",
     "categorie": "Succulente",
     "exposition": "Soleil",
     "quantite": 4,
     "prixUnitaire": 35,
-    "image": ""
+    "image": "https://images.unsplash.com/photo-1459411552884-841db9b3cc2a?w=600"
   },
   {
-    "id": "plant-004",
+    "id": 4,
     "nom": "Aloe Vera",
-    "nomScientifique": "Aloe barbadensis",
+    "nomScientifique": "Aloe barbadensis miller",
     "categorie": "Succulente",
-    "exposition": "Mi-ombre",
+    "exposition": "Soleil",
     "quantite": 12,
     "prixUnitaire": 40,
-    "image": ""
+    "image": "https://images.unsplash.com/photo-1501004318641-b39e6451bec6?w=600"
   },
   {
-    "id": "plant-005",
+    "id": 5,
     "nom": "Rose rouge",
     "nomScientifique": "Rosa",
     "categorie": "Fleur",
     "exposition": "Soleil",
     "quantite": 30,
     "prixUnitaire": 25,
-    "image": ""
+    "image": "https://images.unsplash.com/photo-1494972308805-463bc619d34e?w=600"
   },
   {
-    "id": "plant-006",
+    "id": 6,
     "nom": "Monstera",
     "nomScientifique": "Monstera deliciosa",
     "categorie": "Intérieur",
-    "exposition": "Mi-ombre",
+    "exposition": "Lumière indirecte",
     "quantite": 8,
     "prixUnitaire": 120,
-    "image": ""
+    "image": "https://images.unsplash.com/photo-1614594975525-e45190c55d0b?w=600"
   },
   {
-    "id": "plant-007",
+    "id": 7,
     "nom": "Ficus",
-    "nomScientifique": "Ficus benjamina",
+    "nomScientifique": "Ficus elastica",
     "categorie": "Intérieur",
     "exposition": "Lumière indirecte",
     "quantite": 15,
     "prixUnitaire": 90,
-    "image": ""
+    "image": "https://images.unsplash.com/photo-1509423350716-97f9360b4e09?w=600"
   },
   {
-    "id": "plant-008",
+    "id": 8,
     "nom": "Citronnier",
     "nomScientifique": "Citrus limon",
     "categorie": "Arbre fruitier",
     "exposition": "Soleil",
     "quantite": 3,
     "prixUnitaire": 150,
-    "image": ""
+    "image": "https://images.unsplash.com/photo-1590502593747-42a996133562?w=600"
   },
   {
-    "id": "plant-009",
+    "id": 9,
     "nom": "Olivier",
     "nomScientifique": "Olea europaea",
     "categorie": "Arbre fruitier",
     "exposition": "Soleil",
     "quantite": 10,
     "prixUnitaire": 200,
-    "image": ""
+    "image": "https://images.unsplash.com/photo-1471193945509-9ad0617afabf?w=600"
   },
   {
-    "id": "plant-010",
+    "id": 10,
     "nom": "Lavande",
     "nomScientifique": "Lavandula",
     "categorie": "Aromatique",
     "exposition": "Soleil",
     "quantite": 5,
     "prixUnitaire": 30,
-    "image": ""
+    "image": "https://images.unsplash.com/photo-1499002238440-d264edd596ec?w=600"
   }
 ]
