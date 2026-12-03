@@ -7,7 +7,7 @@ const plants = await response.json();
 return plants;
 }
 export async function getCity(city){
-    const response = await fetch(`https://geocoding-api.open-meteo.com/v1/search?name=${encodeURIComponent(city)}&count=1`)
+    const response = await fetch(`https://geocoding-api.open-meteo.com/v1/search?name=${encodeURIComponent(city)}&count=10&countryCode=MA`)
     const data = await response.json()
     return data
 }

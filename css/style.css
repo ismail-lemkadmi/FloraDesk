@@ -302,22 +302,24 @@ button:hover {
 }
 
 
-/* =========================
-   10. PLANT FORM
-========================= */
+/*
+ 10. PLANT FORM
+ */
 
 #plant-form-section {
     background-color: white;
     padding: 25px;
     border: 1px solid #e5ece5;
     border-radius: 12px;
-    max-width: 600px;
+    width: 500px;
+    
 }
 
 #plant-form {
     display: flex;
     flex-direction: column;
     gap: 15px;
+    margin: 0;
 }
 
 .form-group {
@@ -335,9 +337,9 @@ button:hover {
 }
 
 
-/* =========================
+/* 
    11. EMPTY MESSAGE
-========================= */
+ */
 
 #empty-message {
     text-align: center;
@@ -346,9 +348,9 @@ button:hover {
 }
 
 
-/* =========================
+/* 
    12. ABOUT & FOOTER
-========================= */
+ */
 
 #about {
     background-color: #eaf3eb;
@@ -364,9 +366,9 @@ footer {
 }
 
 
-/* =========================
+/* 
    13. RESPONSIVE
-========================= */
+*/
 
 @media (max-width: 1000px) {
 
@@ -452,4 +454,31 @@ footer {
     object-fit: cover;
     border-radius: 10px;
     display: block;
+}
+
+
+dialog {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    margin: 0;
+    border: none;
+    border-radius: 15px;
+    padding: 25px;
+    
+}
+
+dialog::backdrop {
+    background: rgba(0, 0, 0, 0.5);
+}
+
+
+
+/*   error msg    */
+.error-message {
+    display: block;
+    color: #dc2626;
+    font-size: 13px;
+    margin-top: 5px;
 }
