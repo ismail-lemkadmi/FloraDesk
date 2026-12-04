@@ -15,7 +15,7 @@ export function validateCategory(category) {
 }
 
 export function validateExposure(exposure) {
-    const regex = /^[A-Za-zÀ-ÿ\s]+$/;
+    const regex = /^[A-Za-zÀ-ÿ\s-]+$/;
     return regex.test(exposure.trim());
 }
 
